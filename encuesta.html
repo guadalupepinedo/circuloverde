@@ -1,0 +1,95 @@
+<!DOCTYPE html> 
+<html lang="es">
+    <head>
+        <meta charset="UTF-8"> 
+        <title>Círculo Verde</title>
+        <link href="css/estilos.css" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <script src="js/menu.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <div id="logo">
+                <img src="imagenes/logocirculoverde.png" alt="Logo de Círculo Verde">
+            </div>
+            <button
+            class="menu-btn"
+            type="button"
+            title="Abrir menú"
+            aria-label="Abrir menú">
+            <div class="btn-linea"></div>
+            <div class="btn-linea"></div>
+            <div class="btn-linea"></div>
+          </button>
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="como_ayudar.html">¿Cómo ayudar?</a></li>
+                    <li><a href="noticiero.html">Noticiero</a></li>
+                    <li><a href="equipo.html">Equipo</a></li>
+                    <li><a href="proyecto.html">Proyecto</a></li>
+                    <li><a href="encuesta.html">Encuesta</a></li>
+                </ul>
+            </nav>
+        </header>
+    <main>
+        <h2>Sumate a nuestro equipo de voluntarios.</h2>
+        <p>¡Hola! En Círculo Verde creemos que cada acción cuenta, y por eso abrimos la posibilidad de que te sumes a nuestro staff en los próximos eventos.</p>
+        <p>Si querés <span>colaborar, aprender y ser parte de actividades que generan un impacto positivo</span> en la comunidad y en el medio ambiente, completá esta breve encuesta con tus datos.</p>
+        <section>
+            <article>
+                <form action="destino.html" method="post">
+                    <fieldset>
+                        <legend>
+                            <h3>Encuesta para voluntarios :</h3>
+                        </legend>
+                        <label>¿En qué tipo de eventos te interesa participar?</label>
+                        <select class="select-css">
+                            <option>Seleccionar...</option>
+                            <option value="Consulta">Jornadas de limpieza comunitaria.</option>
+                            <option value="Solicitud" selected>Talleres para infancias.</option>
+                            <option value="Otros">Ferias sustentables.</option>
+                            <option value="NS/NC">Todos.</option>
+                        </select>
+                        <div>
+                            <ul>
+                                <li>
+                                    <label for="textoContenidos">Nombre y Apellido:</label>
+                                    <input type="text" id="textoContenidos" />
+                                </li>
+                                <li>
+                                    <label for="">Barrio:</label>
+                                    <input type="search" name="" />
+                                </li>
+                                <li>
+                                    <label for="">Número de teléfono:</label>
+                                    <input type=tel required placeholder="N° de Telefono" name="telefono" />
+                                </li>
+                                <li>
+                                    <label for="">E-Mail:</label>
+                                    <input type=email required name="emailUsuario" />
+                                </li>
+                                <li>
+                                    <label for="">Fecha de nacimiento:</label>
+                                    <input type=date required name="fecha" />
+                                </li>
+                            </ul>
+                        </div>
+                        <label for="textarea9">Dudas/Preguntas:<span class="required"> *</span></label>
+                        <textarea name="textarea9" id="textarea9" class="textarea9"></textarea>
+                    </fieldset>
+
+                    <label for="botonEnviar"></label>
+                    <button class="botonEnviar" name="botonEnviar">Enviar</button>
+                </form>
+            </article>
+        </section>
+        <h3>¡Tu compromiso puede hacer la diferencia!</h3>
+        <p>Nos estaremos comunicando vía Whatsapp para hacerte saber las novedades. ¡Muchas gracias!</p>
+    </main>
+    </body>
+    <footer>
+        <p>Contacto: 01112345678</p>
+        <p>Nuestra ubicación: Av. Lisandro de la Torre y calle 162, Ranelagh Berazategui</p>
+    </footer>
+</html>
